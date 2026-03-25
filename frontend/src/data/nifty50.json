@@ -1,0 +1,1305 @@
+{
+  "stocks": [
+    {
+      "symbol": "RELIANCE.NS",
+      "name": "Reliance Industries",
+      "sector": "Energy",
+      "price": 1395.5,
+      "lot": 250,
+      "change": -0.52,
+      "prevClose": 1402.7945315641334
+    },
+    {
+      "symbol": "TCS.NS",
+      "name": "Tata Consultancy Svcs",
+      "sector": "IT",
+      "price": 3485.0,
+      "lot": 150,
+      "change": -0.78,
+      "prevClose": 3512.3966942148763
+    },
+    {
+      "symbol": "HDFCBANK.NS",
+      "name": "HDFC Bank",
+      "sector": "Banking",
+      "price": 1712.35,
+      "lot": 550,
+      "change": 0.8,
+      "prevClose": 1698.7599206349205
+    },
+    {
+      "symbol": "ICICIBANK.NS",
+      "name": "ICICI Bank",
+      "sector": "Banking",
+      "price": 1302.45,
+      "lot": 700,
+      "change": 1.06,
+      "prevClose": 1288.7888383138732
+    },
+    {
+      "symbol": "INFY.NS",
+      "name": "Infosys",
+      "sector": "IT",
+      "price": 1598.2,
+      "lot": 400,
+      "change": -0.89,
+      "prevClose": 1612.5517102209667
+    },
+    {
+      "symbol": "SBIN.NS",
+      "name": "State Bank of India",
+      "sector": "Banking",
+      "price": 782.55,
+      "lot": 1500,
+      "change": 0.95,
+      "prevClose": 775.1857355126299
+    },
+    {
+      "symbol": "BHARTIARTL.NS",
+      "name": "Bharti Airtel",
+      "sector": "Telecom",
+      "price": 1685.7,
+      "lot": 500,
+      "change": 0.8,
+      "prevClose": 1672.3214285714287
+    },
+    {
+      "symbol": "ITC.NS",
+      "name": "ITC Limited",
+      "sector": "FMCG",
+      "price": 418.25,
+      "lot": 1600,
+      "change": -0.84,
+      "prevClose": 421.79306171843484
+    },
+    {
+      "symbol": "KOTAKBANK.NS",
+      "name": "Kotak Mahindra Bank",
+      "sector": "Banking",
+      "price": 1995.6,
+      "lot": 400,
+      "change": 0.87,
+      "prevClose": 1978.388024189551
+    },
+    {
+      "symbol": "LT.NS",
+      "name": "Larsen & Toubro",
+      "sector": "Infrastructure",
+      "price": 3352.8,
+      "lot": 150,
+      "change": -1.08,
+      "prevClose": 3389.4055802668827
+    },
+    {
+      "symbol": "AXISBANK.NS",
+      "name": "Axis Bank",
+      "sector": "Banking",
+      "price": 1098.45,
+      "lot": 625,
+      "change": 1.22,
+      "prevClose": 1085.2104327208062
+    },
+    {
+      "symbol": "MARUTI.NS",
+      "name": "Maruti Suzuki India",
+      "sector": "Auto",
+      "price": 12356.0,
+      "lot": 100,
+      "change": 0.55,
+      "prevClose": 12288.413724515165
+    },
+    {
+      "symbol": "SUNPHARMA.NS",
+      "name": "Sun Pharmaceutical",
+      "sector": "Pharma",
+      "price": 1712.6,
+      "lot": 350,
+      "change": 0.84,
+      "prevClose": 1698.3339944466481
+    },
+    {
+      "symbol": "TITAN.NS",
+      "name": "Titan Company",
+      "sector": "Consumer",
+      "price": 3245.8,
+      "lot": 175,
+      "change": -1.0,
+      "prevClose": 3278.5858585858587
+    },
+    {
+      "symbol": "BAJFINANCE.NS",
+      "name": "Bajaj Finance",
+      "sector": "Finance",
+      "price": 6892.3,
+      "lot": 125,
+      "change": 0.69,
+      "prevClose": 6845.0690237362205
+    },
+    {
+      "symbol": "WIPRO.NS",
+      "name": "Wipro",
+      "sector": "IT",
+      "price": 298.45,
+      "lot": 1500,
+      "change": -1.44,
+      "prevClose": 302.81047077922074
+    },
+    {
+      "symbol": "ULTRACEMCO.NS",
+      "name": "UltraTech Cement",
+      "sector": "Cement",
+      "price": 11245.0,
+      "lot": 100,
+      "change": 0.5,
+      "prevClose": 11189.05472636816
+    },
+    {
+      "symbol": "ONGC.NS",
+      "name": "Oil & Natural Gas Corp",
+      "sector": "Energy",
+      "price": 265.8,
+      "lot": 4850,
+      "change": -0.97,
+      "prevClose": 268.4035140866404
+    },
+    {
+      "symbol": "POWERGRID.NS",
+      "name": "Power Grid Corp",
+      "sector": "Utilities",
+      "price": 298.55,
+      "lot": 3000,
+      "change": 1.13,
+      "prevClose": 295.2140808859883
+    },
+    {
+      "symbol": "NTPC.NS",
+      "name": "NTPC",
+      "sector": "Utilities",
+      "price": 362.45,
+      "lot": 3375,
+      "change": 1.02,
+      "prevClose": 358.7903385468224
+    },
+    {
+      "symbol": "JSWSTEEL.NS",
+      "name": "JSW Steel",
+      "sector": "Metals",
+      "price": 942.3,
+      "lot": 600,
+      "change": -1.71,
+      "prevClose": 958.6936616135924
+    },
+    {
+      "symbol": "TATASTEEL.NS",
+      "name": "Tata Steel",
+      "sector": "Metals",
+      "price": 148.55,
+      "lot": 5500,
+      "change": -1.75,
+      "prevClose": 151.19592875318068
+    },
+    {
+      "symbol": "TATAMOTORS.NS",
+      "name": "Tata Motors",
+      "sector": "Auto",
+      "price": 698.45,
+      "lot": 550,
+      "change": -2.01,
+      "prevClose": 712.7768139606083
+    },
+    {
+      "symbol": "ADANIENT.NS",
+      "name": "Adani Enterprises",
+      "sector": "Conglomerate",
+      "price": 2312.6,
+      "lot": 250,
+      "change": 1.01,
+      "prevClose": 2289.4762894762894
+    },
+    {
+      "symbol": "ADANIPORTS.NS",
+      "name": "Adani Ports & SEZ",
+      "sector": "Infrastructure",
+      "price": 1198.35,
+      "lot": 400,
+      "change": 1.34,
+      "prevClose": 1182.5044404973355
+    },
+    {
+      "symbol": "COALINDIA.NS",
+      "name": "Coal India",
+      "sector": "Mining",
+      "price": 398.7,
+      "lot": 2100,
+      "change": -0.92,
+      "prevClose": 402.4020993136859
+    },
+    {
+      "symbol": "DIVISLAB.NS",
+      "name": "Divi's Laboratories",
+      "sector": "Pharma",
+      "price": 5128.4,
+      "lot": 100,
+      "change": 0.76,
+      "prevClose": 5089.718142119888
+    },
+    {
+      "symbol": "DRREDDY.NS",
+      "name": "Dr. Reddy's Labs",
+      "sector": "Pharma",
+      "price": 1198.25,
+      "lot": 125,
+      "change": -1.2,
+      "prevClose": 1212.8036437246963
+    },
+    {
+      "symbol": "BAJAJFINSV.NS",
+      "name": "Bajaj Finserv",
+      "sector": "Finance",
+      "price": 1645.8,
+      "lot": 500,
+      "change": 1.06,
+      "prevClose": 1628.537502473778
+    },
+    {
+      "symbol": "EICHERMOT.NS",
+      "name": "Eicher Motors",
+      "sector": "Auto",
+      "price": 4892.3,
+      "lot": 175,
+      "change": 0.74,
+      "prevClose": 4856.362914433194
+    },
+    {
+      "symbol": "GRASIM.NS",
+      "name": "Grasim Industries",
+      "sector": "Diversified",
+      "price": 2698.45,
+      "lot": 250,
+      "change": -0.53,
+      "prevClose": 2712.827988338192
+    },
+    {
+      "symbol": "HCLTECH.NS",
+      "name": "HCL Technologies",
+      "sector": "IT",
+      "price": 1598.3,
+      "lot": 500,
+      "change": -0.88,
+      "prevClose": 1612.4899112187247
+    },
+    {
+      "symbol": "HEROMOTOCO.NS",
+      "name": "Hero MotoCorp",
+      "sector": "Auto",
+      "price": 4125.6,
+      "lot": 100,
+      "change": 0.89,
+      "prevClose": 4089.2060660124894
+    },
+    {
+      "symbol": "HINDALCO.NS",
+      "name": "Hindalco Industries",
+      "sector": "Metals",
+      "price": 645.8,
+      "lot": 875,
+      "change": -1.01,
+      "prevClose": 652.3891302151732
+    },
+    {
+      "symbol": "INDUSINDBK.NS",
+      "name": "IndusInd Bank",
+      "sector": "Banking",
+      "price": 1012.45,
+      "lot": 600,
+      "change": 1.38,
+      "prevClose": 998.6683764056027
+    },
+    {
+      "symbol": "NESTLEIND.NS",
+      "name": "Nestle India",
+      "sector": "FMCG",
+      "price": 2278.9,
+      "lot": 400,
+      "change": -1.45,
+      "prevClose": 2312.430238457636
+    },
+    {
+      "symbol": "CIPLA.NS",
+      "name": "Cipla",
+      "sector": "Pharma",
+      "price": 1512.35,
+      "lot": 650,
+      "change": 0.9,
+      "prevClose": 1498.860257680872
+    },
+    {
+      "symbol": "TECHM.NS",
+      "name": "Tech Mahindra",
+      "sector": "IT",
+      "price": 1412.8,
+      "lot": 400,
+      "change": -1.1,
+      "prevClose": 1428.5136501516683
+    },
+    {
+      "symbol": "BPCL.NS",
+      "name": "Bharat Petroleum",
+      "sector": "Energy",
+      "price": 298.45,
+      "lot": 3000,
+      "change": -1.44,
+      "prevClose": 302.81047077922074
+    },
+    {
+      "symbol": "BRITANNIA.NS",
+      "name": "Britannia Industries",
+      "sector": "FMCG",
+      "price": 5312.4,
+      "lot": 200,
+      "change": 0.43,
+      "prevClose": 5289.65448571144
+    },
+    {
+      "symbol": "TATACONSUM.NS",
+      "name": "Tata Consumer Prod",
+      "sector": "FMCG",
+      "price": 1012.6,
+      "lot": 550,
+      "change": 1.42,
+      "prevClose": 998.4224018931178
+    },
+    {
+      "symbol": "SBILIFE.NS",
+      "name": "SBI Life Insurance",
+      "sector": "Insurance",
+      "price": 1612.35,
+      "lot": 375,
+      "change": 0.85,
+      "prevClose": 1598.7605354486861
+    },
+    {
+      "symbol": "HDFCLIFE.NS",
+      "name": "HDFC Life Insurance",
+      "sector": "Insurance",
+      "price": 645.8,
+      "lot": 1100,
+      "change": 1.14,
+      "prevClose": 638.5208621712477
+    },
+    {
+      "symbol": "APOLLOHOSP.NS",
+      "name": "Apollo Hospitals",
+      "sector": "Healthcare",
+      "price": 6945.3,
+      "lot": 125,
+      "change": 0.81,
+      "prevClose": 6889.49508977284
+    },
+    {
+      "symbol": "UPL.NS",
+      "name": "UPL",
+      "sector": "Chemicals",
+      "price": 498.45,
+      "lot": 1300,
+      "change": -2.8,
+      "prevClose": 512.8086419753087
+    },
+    {
+      "symbol": "HINDUNILVR.NS",
+      "name": "Hindustan Unilever",
+      "sector": "FMCG",
+      "price": 2278.9,
+      "lot": 300,
+      "change": -0.71,
+      "prevClose": 2295.1958908248566
+    },
+    {
+      "symbol": "ASIANPAINT.NS",
+      "name": "Asian Paints",
+      "sector": "Chemicals",
+      "price": 2198.3,
+      "lot": 300,
+      "change": -2.11,
+      "prevClose": 2245.683930942895
+    },
+    {
+      "symbol": "DMART.NS",
+      "name": "Avenue Supermarts (DMart)",
+      "sector": "Retail",
+      "price": 3712.45,
+      "lot": 125,
+      "change": 0.61,
+      "prevClose": 3689.9413577179207
+    },
+    {
+      "symbol": "PIDILITIND.NS",
+      "name": "Pidilite Industries",
+      "sector": "Chemicals",
+      "price": 2912.45,
+      "lot": 250,
+      "change": 0.79,
+      "prevClose": 2889.621986308165
+    },
+    {
+      "symbol": "BERGEPAINT.NS",
+      "name": "Berger Paints",
+      "sector": "Chemicals",
+      "price": 512.3,
+      "lot": 1100,
+      "change": -1.25,
+      "prevClose": 518.7848101265822
+    },
+    {
+      "symbol": "GODREJCP.NS",
+      "name": "Godrej Consumer Prod",
+      "sector": "FMCG",
+      "price": 1198.35,
+      "lot": 500,
+      "change": -1.19,
+      "prevClose": 1212.7821070741827
+    },
+    {
+      "symbol": "MARICO.NS",
+      "name": "Marico",
+      "sector": "FMCG",
+      "price": 545.8,
+      "lot": 1200,
+      "change": -1.19,
+      "prevClose": 552.3732415747394
+    },
+    {
+      "symbol": "DABUR.NS",
+      "name": "Dabur India",
+      "sector": "FMCG",
+      "price": 498.45,
+      "lot": 1250,
+      "change": -2.8,
+      "prevClose": 512.8086419753087
+    },
+    {
+      "symbol": "COLPAL.NS",
+      "name": "Colgate-Palmolive",
+      "sector": "FMCG",
+      "price": 2712.35,
+      "lot": 250,
+      "change": 0.5,
+      "prevClose": 2698.855721393035
+    },
+    {
+      "symbol": "MUTHOOTFIN.NS",
+      "name": "Muthoot Finance",
+      "sector": "Finance",
+      "price": 1945.3,
+      "lot": 375,
+      "change": 0.87,
+      "prevClose": 1928.5218598195697
+    },
+    {
+      "symbol": "CHOLAFIN.NS",
+      "name": "Cholamandalam Invest",
+      "sector": "Finance",
+      "price": 1512.45,
+      "lot": 500,
+      "change": 0.91,
+      "prevClose": 1498.8108215241302
+    },
+    {
+      "symbol": "LICHSGFIN.NS",
+      "name": "LIC Housing Finance",
+      "sector": "Finance",
+      "price": 598.45,
+      "lot": 1000,
+      "change": -2.34,
+      "prevClose": 612.7892688920746
+    },
+    {
+      "symbol": "SBICARD.NS",
+      "name": "SBI Cards & Payments",
+      "sector": "NBFC",
+      "price": 876.5,
+      "lot": 800,
+      "change": 0.99,
+      "prevClose": 867.93
+    },
+    {
+      "symbol": "HDFCAMC.NS",
+      "name": "HDFC AMC",
+      "sector": "Finance",
+      "price": 3912.45,
+      "lot": 200,
+      "change": 0.87,
+      "prevClose": 3878.7052642014473
+    },
+    {
+      "symbol": "NIPPONLTD.NS",
+      "name": "Nippon India AMC",
+      "sector": "Finance",
+      "price": 654.3,
+      "lot": 1200,
+      "change": -0.06,
+      "prevClose": 654.7
+    },
+    {
+      "symbol": "ICICIGI.NS",
+      "name": "ICICI Lombard GIC",
+      "sector": "Insurance",
+      "price": 1987.6,
+      "lot": 350,
+      "change": 1.87,
+      "prevClose": 1951.14
+    },
+    {
+      "symbol": "ICICIPRULI.NS",
+      "name": "ICICI Prudential Life",
+      "sector": "Insurance",
+      "price": 678.9,
+      "lot": 1100,
+      "change": 0.82,
+      "prevClose": 673.38
+    },
+    {
+      "symbol": "STARHEALTH.NS",
+      "name": "Star Health Insurance",
+      "sector": "Insurance",
+      "price": 543.2,
+      "lot": 1400,
+      "change": 0.57,
+      "prevClose": 540.12
+    },
+    {
+      "symbol": "BANDHANBNK.NS",
+      "name": "Bandhan Bank",
+      "sector": "Banking",
+      "price": 234.5,
+      "lot": 5000,
+      "change": 0.75,
+      "prevClose": 232.75
+    },
+    {
+      "symbol": "FEDERALBNK.NS",
+      "name": "Federal Bank",
+      "sector": "Banking",
+      "price": 198.35,
+      "lot": 5000,
+      "change": 1.3,
+      "prevClose": 195.80454096742352
+    },
+    {
+      "symbol": "IDFCFIRSTB.NS",
+      "name": "IDFC First Bank",
+      "sector": "Banking",
+      "price": 72.45,
+      "lot": 12500,
+      "change": -3.14,
+      "prevClose": 74.79867850505885
+    },
+    {
+      "symbol": "RBLBANK.NS",
+      "name": "RBL Bank",
+      "sector": "Banking",
+      "price": 145.6,
+      "lot": 3000,
+      "change": -2.8,
+      "prevClose": 149.79423868312756
+    },
+    {
+      "symbol": "YESBANK.NS",
+      "name": "Yes Bank",
+      "sector": "Banking",
+      "price": 18.45,
+      "lot": 40000,
+      "change": -6.82,
+      "prevClose": 19.800386349001933
+    },
+    {
+      "symbol": "PNB.NS",
+      "name": "Punjab National Bank",
+      "sector": "Banking",
+      "price": 98.3,
+      "lot": 7500,
+      "change": -2.19,
+      "prevClose": 100.5009712708312
+    },
+    {
+      "symbol": "BANKBARODA.NS",
+      "name": "Bank of Baroda",
+      "sector": "Banking",
+      "price": 245.8,
+      "lot": 3700,
+      "change": -1.05,
+      "prevClose": 248.40828701364325
+    },
+    {
+      "symbol": "CANBK.NS",
+      "name": "Canara Bank",
+      "sector": "Banking",
+      "price": 98.45,
+      "lot": 8500,
+      "change": -1.35,
+      "prevClose": 99.79726305119108
+    },
+    {
+      "symbol": "UNIONBANK.NS",
+      "name": "Union Bank of India",
+      "sector": "Banking",
+      "price": 145.6,
+      "lot": 7000,
+      "change": 1.53,
+      "prevClose": 143.41
+    },
+    {
+      "symbol": "MPHASIS.NS",
+      "name": "Mphasis",
+      "sector": "IT",
+      "price": 2598.45,
+      "lot": 250,
+      "change": 0.76,
+      "prevClose": 2578.8507344184195
+    },
+    {
+      "symbol": "LTIM.NS",
+      "name": "LTIMindtree",
+      "sector": "IT",
+      "price": 5398.35,
+      "lot": 100,
+      "change": 0.36,
+      "prevClose": 5378.985651654046
+    },
+    {
+      "symbol": "PERSISTENT.NS",
+      "name": "Persistent Systems",
+      "sector": "IT",
+      "price": 5245.8,
+      "lot": 125,
+      "change": 0.91,
+      "prevClose": 5198.493707263898
+    },
+    {
+      "symbol": "COFORGE.NS",
+      "name": "Coforge",
+      "sector": "IT",
+      "price": 7812.45,
+      "lot": 100,
+      "change": 0.72,
+      "prevClose": 7756.602462271643
+    },
+    {
+      "symbol": "KPITTECH.NS",
+      "name": "KPIT Technologies",
+      "sector": "IT",
+      "price": 1412.6,
+      "lot": 450,
+      "change": 1.01,
+      "prevClose": 1398.4753984753984
+    },
+    {
+      "symbol": "TATAELXSI.NS",
+      "name": "Tata Elxsi",
+      "sector": "IT",
+      "price": 9876.5,
+      "lot": 75,
+      "change": 0.28,
+      "prevClose": 9849.26
+    },
+    {
+      "symbol": "ZOMATO.NS",
+      "name": "Zomato",
+      "sector": "Consumer Tech",
+      "price": 198.45,
+      "lot": 4500,
+      "change": -2.14,
+      "prevClose": 202.78969957081543
+    },
+    {
+      "symbol": "PAYTM.NS",
+      "name": "One 97 Communications",
+      "sector": "Fintech",
+      "price": 712.3,
+      "lot": 1100,
+      "change": 1.98,
+      "prevClose": 698.4702882918218
+    },
+    {
+      "symbol": "NYKAA.NS",
+      "name": "FSN E-Commerce (Nykaa)",
+      "sector": "Consumer Tech",
+      "price": 145.6,
+      "lot": 5600,
+      "change": -2.8,
+      "prevClose": 149.79423868312756
+    },
+    {
+      "symbol": "POLICYBZR.NS",
+      "name": "PB Fintech (PolicyBazaar)",
+      "sector": "Fintech",
+      "price": 1876.4,
+      "lot": 375,
+      "change": -1.01,
+      "prevClose": 1895.58
+    },
+    {
+      "symbol": "MAHINDRA.NS",
+      "name": "Mahindra & Mahindra",
+      "sector": "Auto",
+      "price": 2987.6,
+      "lot": 175,
+      "change": 0.75,
+      "prevClose": 2965.25
+    },
+    {
+      "symbol": "M&M.NS",
+      "name": "Mahindra & Mahindra",
+      "sector": "Auto",
+      "price": 2898.45,
+      "lot": 175,
+      "change": 0.69,
+      "prevClose": 2878.5877445625188
+    },
+    {
+      "symbol": "BAJAJ-AUTO.NS",
+      "name": "Bajaj Auto",
+      "sector": "Auto",
+      "price": 8912.3,
+      "lot": 75,
+      "change": 0.63,
+      "prevClose": 8856.504024644737
+    },
+    {
+      "symbol": "TVSMOTOR.NS",
+      "name": "TVS Motor Company",
+      "sector": "Auto",
+      "price": 2198.35,
+      "lot": 250,
+      "change": 0.9,
+      "prevClose": 2178.741328047572
+    },
+    {
+      "symbol": "ASHOKLEY.NS",
+      "name": "Ashok Leyland",
+      "sector": "Auto",
+      "price": 212.45,
+      "lot": 4500,
+      "change": -1.55,
+      "prevClose": 215.7948197054342
+    },
+    {
+      "symbol": "MOTHERSON.NS",
+      "name": "Samvardhana Motherson",
+      "sector": "Auto",
+      "price": 145.8,
+      "lot": 5500,
+      "change": -2.41,
+      "prevClose": 149.40055333538274
+    },
+    {
+      "symbol": "BALKRISIND.NS",
+      "name": "Balkrishna Industries",
+      "sector": "Auto",
+      "price": 2987.6,
+      "lot": 250,
+      "change": -0.73,
+      "prevClose": 3009.49
+    },
+    {
+      "symbol": "MRF.NS",
+      "name": "MRF",
+      "sector": "Auto",
+      "price": 134567.0,
+      "lot": 10,
+      "change": -0.86,
+      "prevClose": 135732.47
+    },
+    {
+      "symbol": "AUROPHARMA.NS",
+      "name": "Aurobindo Pharma",
+      "sector": "Pharma",
+      "price": 1212.3,
+      "lot": 700,
+      "change": 1.15,
+      "prevClose": 1198.5170538803757
+    },
+    {
+      "symbol": "TORNTPHARM.NS",
+      "name": "Torrent Pharma",
+      "sector": "Pharma",
+      "price": 2898.3,
+      "lot": 200,
+      "change": 0.69,
+      "prevClose": 2878.4387724699577
+    },
+    {
+      "symbol": "ALKEM.NS",
+      "name": "Alkem Laboratories",
+      "sector": "Pharma",
+      "price": 6789.5,
+      "lot": 125,
+      "change": 1.18,
+      "prevClose": 6710.57
+    },
+    {
+      "symbol": "LUPIN.NS",
+      "name": "Lupin",
+      "sector": "Pharma",
+      "price": 1998.45,
+      "lot": 325,
+      "change": 1.0,
+      "prevClose": 1978.6633663366338
+    },
+    {
+      "symbol": "BIOCON.NS",
+      "name": "Biocon",
+      "sector": "Pharma",
+      "price": 298.45,
+      "lot": 2800,
+      "change": -1.44,
+      "prevClose": 302.81047077922074
+    },
+    {
+      "symbol": "ABBOTINDIA.NS",
+      "name": "Abbott India",
+      "sector": "Pharma",
+      "price": 27845.0,
+      "lot": 30,
+      "change": 0.84,
+      "prevClose": 27613.05037683459
+    },
+    {
+      "symbol": "VEDL.NS",
+      "name": "Vedanta",
+      "sector": "Metals",
+      "price": 445.8,
+      "lot": 2100,
+      "change": -1.46,
+      "prevClose": 452.405114674244
+    },
+    {
+      "symbol": "NATIONALUM.NS",
+      "name": "National Aluminium",
+      "sector": "Metals",
+      "price": 198.45,
+      "lot": 4500,
+      "change": -2.14,
+      "prevClose": 202.78969957081543
+    },
+    {
+      "symbol": "SAIL.NS",
+      "name": "Steel Authority of India",
+      "sector": "Metals",
+      "price": 112.45,
+      "lot": 7700,
+      "change": -2.89,
+      "prevClose": 115.79651941097725
+    },
+    {
+      "symbol": "JINDALSTEL.NS",
+      "name": "Jindal Steel & Power",
+      "sector": "Metals",
+      "price": 987.6,
+      "lot": 750,
+      "change": 0.78,
+      "prevClose": 979.93
+    },
+    {
+      "symbol": "NMDC.NS",
+      "name": "NMDC",
+      "sector": "Mining",
+      "price": 212.35,
+      "lot": 4000,
+      "change": -1.6,
+      "prevClose": 215.8028455284553
+    },
+    {
+      "symbol": "DLF.NS",
+      "name": "DLF",
+      "sector": "Realty",
+      "price": 876.5,
+      "lot": 825,
+      "change": 1.56,
+      "prevClose": 863.02
+    },
+    {
+      "symbol": "GODREJPROP.NS",
+      "name": "Godrej Properties",
+      "sector": "Realty",
+      "price": 2987.6,
+      "lot": 225,
+      "change": 1.45,
+      "prevClose": 2945.04
+    },
+    {
+      "symbol": "PRESTIGE.NS",
+      "name": "Prestige Estates",
+      "sector": "Realty",
+      "price": 1678.9,
+      "lot": 450,
+      "change": 1.01,
+      "prevClose": 1662.1
+    },
+    {
+      "symbol": "OBEROIRLTY.NS",
+      "name": "Oberoi Realty",
+      "sector": "Realty",
+      "price": 1987.6,
+      "lot": 350,
+      "change": 0.2,
+      "prevClose": 1983.62
+    },
+    {
+      "symbol": "IRFC.NS",
+      "name": "Indian Railway Finance",
+      "sector": "Finance",
+      "price": 178.45,
+      "lot": 4000,
+      "change": -2.38,
+      "prevClose": 182.80065560335996
+    },
+    {
+      "symbol": "IRB.NS",
+      "name": "IRB Infrastructure",
+      "sector": "Infrastructure",
+      "price": 98.75,
+      "lot": 10000,
+      "change": -0.77,
+      "prevClose": 99.51
+    },
+    {
+      "symbol": "LTTS.NS",
+      "name": "L&T Technology Svcs",
+      "sector": "IT",
+      "price": 5678.9,
+      "lot": 100,
+      "change": 0.2,
+      "prevClose": 5667.32
+    },
+    {
+      "symbol": "ADANIGREEN.NS",
+      "name": "Adani Green Energy",
+      "sector": "Utilities",
+      "price": 1212.6,
+      "lot": 400,
+      "change": 1.18,
+      "prevClose": 1198.4581933188376
+    },
+    {
+      "symbol": "ADANITRANS.NS",
+      "name": "Adani Transmission",
+      "sector": "Utilities",
+      "price": 845.3,
+      "lot": 800,
+      "change": 0.81,
+      "prevClose": 838.508084515425
+    },
+    {
+      "symbol": "CESC.NS",
+      "name": "CESC",
+      "sector": "Power",
+      "price": 189.75,
+      "lot": 5200,
+      "change": 1.93,
+      "prevClose": 186.16
+    },
+    {
+      "symbol": "TATAPOWER.NS",
+      "name": "Tata Power",
+      "sector": "Utilities",
+      "price": 398.45,
+      "lot": 1875,
+      "change": -1.08,
+      "prevClose": 402.80024262029923
+    },
+    {
+      "symbol": "TORNTPOWER.NS",
+      "name": "Torrent Power",
+      "sector": "Power",
+      "price": 1678.9,
+      "lot": 450,
+      "change": 0.8,
+      "prevClose": 1665.55
+    },
+    {
+      "symbol": "IEX.NS",
+      "name": "Indian Energy Exchange",
+      "sector": "Power",
+      "price": 198.75,
+      "lot": 4500,
+      "change": -0.16,
+      "prevClose": 199.08
+    },
+    {
+      "symbol": "TRENT.NS",
+      "name": "Trent (Westside)",
+      "sector": "Retail",
+      "price": 7890.5,
+      "lot": 100,
+      "change": 1.74,
+      "prevClose": 7755.71
+    },
+    {
+      "symbol": "ABFRL.NS",
+      "name": "Aditya Birla Fashion",
+      "sector": "Retail",
+      "price": 287.6,
+      "lot": 3700,
+      "change": 1.61,
+      "prevClose": 283.04
+    },
+    {
+      "symbol": "PAGEIND.NS",
+      "name": "Page Industries",
+      "sector": "Consumer",
+      "price": 43210.0,
+      "lot": 15,
+      "change": -0.3,
+      "prevClose": 43342.05
+    },
+    {
+      "symbol": "VBL.NS",
+      "name": "Varun Beverages",
+      "sector": "Beverages",
+      "price": 545.6,
+      "lot": 375,
+      "change": 1.34,
+      "prevClose": 538.385632524176
+    },
+    {
+      "symbol": "RADICO.NS",
+      "name": "Radico Khaitan",
+      "sector": "Beverages",
+      "price": 1645.8,
+      "lot": 350,
+      "change": 1.06,
+      "prevClose": 1628.537502473778
+    },
+    {
+      "symbol": "UNITDSPR.NS",
+      "name": "United Spirits",
+      "sector": "Consumer",
+      "price": 1198.45,
+      "lot": 450,
+      "change": 1.08,
+      "prevClose": 1185.6450336367236
+    },
+    {
+      "symbol": "AAPL.NS",
+      "name": "Aarti Industries",
+      "sector": "Chemicals",
+      "price": 678.9,
+      "lot": 1100,
+      "change": 0.99,
+      "prevClose": 672.26
+    },
+    {
+      "symbol": "NAVINFLUOR.NS",
+      "name": "Navin Fluorine",
+      "sector": "Chemicals",
+      "price": 3987.6,
+      "lot": 175,
+      "change": 0.32,
+      "prevClose": 3974.95
+    },
+    {
+      "symbol": "DEEPAKNTR.NS",
+      "name": "Deepak Nitrite",
+      "sector": "Chemicals",
+      "price": 2678.9,
+      "lot": 275,
+      "change": 1.04,
+      "prevClose": 2651.43
+    },
+    {
+      "symbol": "FLUOROCHEM.NS",
+      "name": "Gujarat Fluorochemicals",
+      "sector": "Chemicals",
+      "price": 4321.0,
+      "lot": 150,
+      "change": 0.29,
+      "prevClose": 4308.46
+    },
+    {
+      "symbol": "HAL.NS",
+      "name": "Hindustan Aeronautics",
+      "sector": "Defence",
+      "price": 4567.8,
+      "lot": 125,
+      "change": -0.3,
+      "prevClose": 4581.47
+    },
+    {
+      "symbol": "BEL.NS",
+      "name": "Bharat Electronics",
+      "sector": "Defence",
+      "price": 298.75,
+      "lot": 3500,
+      "change": 0.67,
+      "prevClose": 296.75
+    },
+    {
+      "symbol": "BHEL.NS",
+      "name": "Bharat Heavy Electricals",
+      "sector": "Capital Goods",
+      "price": 298.75,
+      "lot": 2850,
+      "change": -0.74,
+      "prevClose": 300.98
+    },
+    {
+      "symbol": "GAIL.NS",
+      "name": "GAIL India",
+      "sector": "Energy",
+      "price": 212.45,
+      "lot": 4550,
+      "change": 1.89,
+      "prevClose": 208.51
+    },
+    {
+      "symbol": "IOC.NS",
+      "name": "Indian Oil Corporation",
+      "sector": "Energy",
+      "price": 178.9,
+      "lot": 5500,
+      "change": 1.74,
+      "prevClose": 175.85
+    },
+    {
+      "symbol": "HINDPETRO.NS",
+      "name": "Hindustan Petroleum",
+      "sector": "Energy",
+      "price": 398.75,
+      "lot": 2300,
+      "change": 1.59,
+      "prevClose": 392.49
+    },
+    {
+      "symbol": "DELHIVERY.NS",
+      "name": "Delhivery",
+      "sector": "Logistics",
+      "price": 298.45,
+      "lot": 1800,
+      "change": -1.44,
+      "prevClose": 302.81047077922074
+    },
+    {
+      "symbol": "BLUEDART.NS",
+      "name": "Blue Dart Express",
+      "sector": "Logistics",
+      "price": 7245.8,
+      "lot": 100,
+      "change": 0.78,
+      "prevClose": 7189.7201825759075
+    },
+    {
+      "symbol": "INDHOTEL.NS",
+      "name": "Indian Hotels (Taj)",
+      "sector": "Hospitality",
+      "price": 678.9,
+      "lot": 1100,
+      "change": 1.73,
+      "prevClose": 667.33
+    },
+    {
+      "symbol": "LEMONTREE.NS",
+      "name": "Lemon Tree Hotels",
+      "sector": "Hospitality",
+      "price": 134.5,
+      "lot": 7500,
+      "change": 1.94,
+      "prevClose": 131.94
+    },
+    {
+      "symbol": "INTERGLOBE.NS",
+      "name": "InterGlobe Aviation (IndiGo)",
+      "sector": "Aviation",
+      "price": 4321.0,
+      "lot": 150,
+      "change": -0.44,
+      "prevClose": 4340.23
+    },
+    {
+      "symbol": "VODAFONEIDEA.NS",
+      "name": "Vodafone Idea",
+      "sector": "Telecom",
+      "price": 12.45,
+      "lot": 125000,
+      "change": 0.06,
+      "prevClose": 12.44
+    },
+    {
+      "symbol": "HFCL.NS",
+      "name": "HFCL",
+      "sector": "Telecom",
+      "price": 87.6,
+      "lot": 8600,
+      "change": -1.19,
+      "prevClose": 88.66
+    },
+    {
+      "symbol": "CHAMBLFERT.NS",
+      "name": "Chambal Fertilisers",
+      "sector": "Agri",
+      "price": 456.7,
+      "lot": 2100,
+      "change": 0.58,
+      "prevClose": 454.06
+    },
+    {
+      "symbol": "GNFC.NS",
+      "name": "Gujarat Narmada Valley",
+      "sector": "Chemicals",
+      "price": 689.5,
+      "lot": 1000,
+      "change": 1.0,
+      "prevClose": 682.69
+    },
+    {
+      "symbol": "^NSEI",
+      "name": "Nifty 50 Index",
+      "sector": "Index",
+      "price": 24312.45,
+      "lot": 1,
+      "change": -0.71,
+      "prevClose": 24487.49
+    },
+    {
+      "symbol": "^NSEBANK",
+      "name": "Bank Nifty Index",
+      "sector": "Index",
+      "price": 52341.2,
+      "lot": 1,
+      "change": 0.33,
+      "prevClose": 52171.2
+    }
+  ],
+  "indices": {
+    "NIFTY50": {
+      "name": "NIFTY 50",
+      "value": 22847.35,
+      "change": -145.2,
+      "changePct": -0.63
+    },
+    "SENSEX": {
+      "name": "SENSEX",
+      "value": 80218.37,
+      "change": 312.5,
+      "changePct": 0.39
+    },
+    "BANKNIFTY": {
+      "name": "BANK NIFTY",
+      "value": 49124.85,
+      "change": -312.45,
+      "changePct": -0.63
+    },
+    "INDIAVIX": {
+      "name": "India VIX",
+      "value": 14.23,
+      "change": -0.51,
+      "changePct": -3.45
+    }
+  },
+  "marketHours": {
+    "open": "09:15",
+    "close": "15:30",
+    "preOpen": "09:00",
+    "timezone": "Asia/Kolkata"
+  }
+}

@@ -1,0 +1,204 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+  html { background: #0e1117; }
+  body {
+    background: #0e1117;
+    color: #d1d8e8;
+    font-family: 'Inter', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  :root {
+    --bg:      #0e1117;
+    --panel:   #161b27;
+    --card:    #1c2333;
+    --hover:   #222d42;
+    --border:  #2a3347;
+    --borderH: #3d4f6e;
+    --text:    #d1d8e8;
+    --dim:     #6b7a99;
+    --muted:   #3a4560;
+    --green:   #26a69a;
+    --greenBg: #0d2a28;
+    --red:     #ef5350;
+    --redBg:   #2a0d0d;
+    --blue:    #5b8af5;
+    --amber:   #f59e0b;
+    --navy:    #0C447C;
+  }
+}
+
+@layer components {
+  /* Dark card system */
+  .k-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+  }
+  .k-card-header {
+    padding: 10px 16px;
+    border-bottom: 1px solid var(--border);
+    font-size: 11px;
+    font-weight: 800;
+    color: var(--dim);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .k-panel {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+  }
+
+  /* Buttons */
+  .k-btn {
+    padding: 8px 16px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s;
+    border: 1px solid transparent;
+  }
+  .k-btn-primary {
+    background: var(--navy);
+    color: white;
+    border-color: #1a5fa5;
+  }
+  .k-btn-primary:hover { background: #185fa5; }
+  .k-btn-success {
+    background: var(--greenBg);
+    color: var(--green);
+    border-color: var(--green);
+  }
+  .k-btn-success:hover { background: #1a4a46; }
+  .k-btn-danger {
+    background: var(--redBg);
+    color: var(--red);
+    border-color: var(--red);
+  }
+  .k-btn-danger:hover { background: #3a1212; }
+  .k-btn-ghost {
+    background: transparent;
+    color: var(--dim);
+    border-color: var(--border);
+  }
+  .k-btn-ghost:hover { background: var(--hover); color: var(--text); }
+
+  /* Inputs */
+  .k-input {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    color: var(--text);
+    padding: 8px 12px;
+    font-size: 13px;
+    outline: none;
+    width: 100%;
+    transition: border-color 0.15s;
+  }
+  .k-input:focus { border-color: var(--blue); }
+  .k-select {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    color: var(--text);
+    padding: 8px 10px;
+    font-size: 12px;
+    outline: none;
+    cursor: pointer;
+  }
+
+  /* Tags */
+  .tag-buy   { background: var(--greenBg); color: var(--green); padding: 2px 8px; border-radius: 3px; font-size: 11px; font-weight: 700; }
+  .tag-sell  { background: var(--redBg);   color: var(--red);   padding: 2px 8px; border-radius: 3px; font-size: 11px; font-weight: 700; }
+  .tag-info  { background: #1a2a50; color: var(--blue); padding: 2px 8px; border-radius: 3px; font-size: 11px; font-weight: 700; }
+
+  /* Legacy light classes still used by Market.jsx */
+  .card         { @apply bg-white rounded-xl border border-gray-200 shadow-sm; }
+  .card-header  { @apply px-5 py-3 border-b border-gray-100 font-semibold text-gray-800; }
+  .btn-primary  { @apply bg-[#0C447C] text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-blue-800 transition-colors disabled:opacity-50 cursor-pointer; }
+  .btn-secondary{ @apply bg-gray-100 text-gray-700 px-4 py-2 rounded-lg text-sm font-medium hover:bg-gray-200 transition-colors cursor-pointer; }
+  .btn-success  { @apply bg-green-600 text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-green-700 transition-colors cursor-pointer; }
+  .btn-danger   { @apply bg-red-600 text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-red-700 transition-colors cursor-pointer; }
+  .metric-card  { @apply bg-white rounded-xl border border-gray-200 p-4 shadow-sm; }
+  .tag-profit   { @apply text-green-700 bg-green-50 px-2 py-0.5 rounded text-xs font-medium; }
+  .tag-loss     { @apply text-red-700 bg-red-50 px-2 py-0.5 rounded text-xs font-medium; }
+  .tag-neutral  { @apply text-gray-600 bg-gray-100 px-2 py-0.5 rounded text-xs font-medium; }
+}
+
+/* Scrollbars — dark */
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: #0e1117; }
+::-webkit-scrollbar-thumb { background: #2a3347; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #3d4f6e; }
+
+/* Monospace price font */
+.font-price { font-family: 'JetBrains Mono', monospace; }
+.font-mono  { font-family: 'JetBrains Mono', monospace; }
+
+/* Profit / loss colours */
+.profit { color: #26a69a; }
+.loss   { color: #ef5350; }
+
+/* Animations */
+@keyframes spin    { from { transform: rotate(0deg) }  to { transform: rotate(360deg) } }
+@keyframes fadeIn  { from { opacity: 0; transform: translateY(4px) } to { opacity: 1; transform: none } }
+@keyframes pulse   { 0%,100% { opacity: 1 } 50% { opacity: 0.4 } }
+.animate-spin   { animation: spin 0.8s linear infinite; }
+.animate-fadeIn { animation: fadeIn 0.2s ease; }
+.animate-pulse  { animation: pulse 1.5s ease-in-out infinite; }
+
+/* Table rows */
+.k-table { width: 100%; border-collapse: collapse; font-size: 12px; }
+.k-table th { padding: 8px 12px; text-align: left; color: var(--dim); font-weight: 700; font-size: 10px; letter-spacing: 0.08em; border-bottom: 1px solid var(--border); background: var(--panel); }
+.k-table td { padding: 8px 12px; border-bottom: 1px solid #1a2236; }
+.k-table tr:hover td { background: var(--hover); }
+
+/* ── AlgoLearn India v3 — Mobile Responsive ─────────────────────── */
+@media (max-width: 768px) {
+  /* Trading layout: stack vertically on mobile */
+  .trading-layout {
+    grid-template-columns: 1fr !important;
+  }
+
+  /* Indicators toolbar: wrap on mobile */
+  .indicators-toolbar {
+    flex-wrap: wrap !important;
+    overflow-x: visible !important;
+  }
+
+  /* General: prevent horizontal overflow */
+  main {
+    padding: 12px 8px !important;
+    overflow-x: hidden;
+  }
+
+  /* Tables: allow horizontal scroll */
+  .table-scroll {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  /* Cards: full width */
+  .stat-card {
+    min-width: 140px !important;
+  }
+
+  /* Hide non-essential columns on mobile */
+  .hide-xs {
+    display: none !important;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 { font-size: 18px !important; }
+  h2 { font-size: 16px !important; }
+
+  .trading-layout {
+    gap: 8px !important;
+  }
+}
